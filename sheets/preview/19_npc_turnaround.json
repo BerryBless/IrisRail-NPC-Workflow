@@ -1,0 +1,12 @@
+{
+  "page": 19,
+  "title": "NPC 전신",
+  "id": "19_npc_turnaround",
+  "images": [
+    "body/npc_front.png",
+    "body/npc_left.png",
+    "body/npc_back.png",
+    "body/npc_front.png",
+    "body/npc_back.png"
+  ]
+}

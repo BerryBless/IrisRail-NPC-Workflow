@@ -1,0 +1,14 @@
+{
+  "page": 14,
+  "title": "양팔과 소맷단",
+  "id": "14_sleeves",
+  "images": [
+    "equipment/sleeve_L_front.png",
+    "equipment/sleeve_L_back.png",
+    "equipment/sleeve_R_front.png",
+    "equipment/sleeve_R_back.png",
+    "uniform/sleeve.png",
+    "equipment/cuff.png",
+    "equipment/button.png"
+  ]
+}

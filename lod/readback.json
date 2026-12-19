@@ -1,0 +1,359 @@
+{
+  "hero": {
+    "triangles": 871448,
+    "bytes": 43990668,
+    "primitives": 44,
+    "jointNames": [
+      "Hips",
+      "LeftUpLeg",
+      "LeftLeg",
+      "LeftFoot",
+      "LeftToeBase",
+      "LeftToe_End",
+      "RightUpLeg",
+      "RightLeg",
+      "RightFoot",
+      "RightToeBase",
+      "RightToe_End",
+      "Skirt.00",
+      "Skirt.01",
+      "Skirt.02",
+      "Skirt.03",
+      "Skirt.04",
+      "Skirt.05",
+      "Skirt.06",
+      "Skirt.07",
+      "Skirt.08",
+      "Skirt.09",
+      "Spine",
+      "Spine1",
+      "Spine2",
+      "LeftShoulder",
+      "LeftArm",
+      "LeftForeArm",
+      "LeftHand",
+      "LeftHandIndex1",
+      "LeftHandIndex2",
+      "LeftHandIndex3",
+      "LeftHandIndex4",
+      "LeftHandMiddle1",
+      "LeftHandMiddle2",
+      "LeftHandMiddle3",
+      "LeftHandMiddle4",
+      "LeftHandPinky1",
+      "LeftHandPinky2",
+      "LeftHandPinky3",
+      "LeftHandPinky4",
+      "LeftHandRing1",
+      "LeftHandRing2",
+      "LeftHandRing3",
+      "LeftHandRing4",
+      "LeftHandThumb1",
+      "LeftHandThumb2",
+      "LeftHandThumb3",
+      "LeftHandThumb4",
+      "Signal",
+      "Neck",
+      "Head",
+      "HeadTop_End",
+      "RightShoulder",
+      "RightArm",
+      "RightForeArm",
+      "RightHand",
+      "RightHandIndex1",
+      "RightHandIndex2",
+      "RightHandIndex3",
+      "RightHandIndex4",
+      "RightHandMiddle1",
+      "RightHandMiddle2",
+      "RightHandMiddle3",
+      "RightHandMiddle4",
+      "RightHandPinky1",
+      "RightHandPinky2",
+      "RightHandPinky3",
+      "RightHandPinky4",
+      "RightHandRing1",
+      "RightHandRing2",
+      "RightHandRing3",
+      "RightHandRing4",
+      "RightHandThumb1",
+      "RightHandThumb2",
+      "RightHandThumb3",
+      "RightHandThumb4"
+    ],
+    "keys": [
+      "blinkLeft",
+      "blinkRight",
+      "aa",
+      "ih",
+      "ou",
+      "ee",
+      "oh",
+      "happy",
+      "angry",
+      "sad",
+      "relaxed",
+      "surprised",
+      "lookUp",
+      "lookDown",
+      "lookLeft",
+      "lookRight"
+    ],
+    "clips": [
+      "Last departure"
+    ]
+  },
+  "npc": {
+    "triangles": 46719,
+    "bytes": 11236268,
+    "primitives": 5,
+    "jointNames": [
+      "Hips",
+      "LeftUpLeg",
+      "LeftLeg",
+      "LeftFoot",
+      "LeftToeBase",
+      "LeftToe_End",
+      "RightUpLeg",
+      "RightLeg",
+      "RightFoot",
+      "RightToeBase",
+      "RightToe_End",
+      "Skirt.00",
+      "Skirt.01",
+      "Skirt.02",
+      "Skirt.03",
+      "Skirt.04",
+      "Skirt.05",
+      "Skirt.06",
+      "Skirt.07",
+      "Skirt.08",
+      "Skirt.09",
+      "Spine",
+      "Spine1",
+      "Spine2",
+      "LeftShoulder",
+      "LeftArm",
+      "LeftForeArm",
+      "LeftHand",
+      "LeftHandIndex1",
+      "LeftHandIndex2",
+      "LeftHandIndex3",
+      "LeftHandIndex4",
+      "LeftHandMiddle1",
+      "LeftHandMiddle2",
+      "LeftHandMiddle3",
+      "LeftHandMiddle4",
+      "LeftHandPinky1",
+      "LeftHandPinky2",
+      "LeftHandPinky3",
+      "LeftHandPinky4",
+      "LeftHandRing1",
+      "LeftHandRing2",
+      "LeftHandRing3",
+      "LeftHandRing4",
+      "LeftHandThumb1",
+      "LeftHandThumb2",
+      "LeftHandThumb3",
+      "LeftHandThumb4",
+      "Signal",
+      "Neck",
+      "Head",
+      "HeadTop_End",
+      "RightShoulder",
+      "RightArm",
+      "RightForeArm",
+      "RightHand",
+      "RightHandIndex1",
+      "RightHandIndex2",
+      "RightHandIndex3",
+      "RightHandIndex4",
+      "RightHandMiddle1",
+      "RightHandMiddle2",
+      "RightHandMiddle3",
+      "RightHandMiddle4",
+      "RightHandPinky1",
+      "RightHandPinky2",
+      "RightHandPinky3",
+      "RightHandPinky4",
+      "RightHandRing1",
+      "RightHandRing2",
+      "RightHandRing3",
+      "RightHandRing4",
+      "RightHandThumb1",
+      "RightHandThumb2",
+      "RightHandThumb3",
+      "RightHandThumb4"
+    ],
+    "keys": [
+      "blinkLeft",
+      "blinkRight",
+      "aa",
+      "ih",
+      "ou",
+      "ee",
+      "oh",
+      "happy",
+      "angry",
+      "sad",
+      "relaxed",
+      "surprised",
+      "lookUp",
+      "lookDown",
+      "lookLeft",
+      "lookRight"
+    ],
+    "clips": [
+      "Last departure"
+    ]
+  },
+  "matchedChannels": 229,
+  "maxKeyTimeDifference": 0.0,
+  "maxChannelDifference": 0.0,
+  "faceFrames": 96,
+  "importerControls": [
+    {
+      "name": "Icosphere",
+      "vertices": 42,
+      "triangles": 80
+    }
+  ],
+  "assetMeshes": [
+    {
+      "name": "Bell | Signal lamp",
+      "triangles": 1920
+    },
+    {
+      "name": "Mesh_0.003",
+      "triangles": 44799
+    }
+  ],
+  "unweighted": 0,
+  "maxInfluences": 4,
+  "textures": {
+    "Bell | Signal lamp Lamp": [
+      128,
+      128
+    ],
+    "Bell | Signal lamp Metal": [
+      128,
+      128
+    ],
+    "Bell | Signal lamp Trim": [
+      128,
+      128
+    ],
+    "Celadon | Hero": [
+      1024,
+      1024
+    ],
+    "Iris_CopperSilk": [
+      768,
+      512
+    ],
+    "model_basecolor": [
+      2048,
+      2048
+    ],
+    "model_normal": [
+      2048,
+      2048
+    ],
+    "NPC Metal": [
+      192,
+      192
+    ],
+    "NPC Trim": [
+      192,
+      192
+    ]
+  },
+  "reimportTriangles": 46719,
+  "frames": [
+    {
+      "frame": 1,
+      "keys": {},
+      "hand": [
+        0.3004440665245056,
+        -0.25455382466316223,
+        1.0519520044326782
+      ]
+    },
+    {
+      "frame": 19,
+      "keys": {
+        "blinkLeft": 1.0,
+        "blinkRight": 1.0
+      },
+      "hand": [
+        0.32085713744163513,
+        -0.28535768389701843,
+        1.094177007675171
+      ]
+    },
+    {
+      "frame": 33,
+      "keys": {
+        "aa": 0.46
+      },
+      "hand": [
+        0.33957603573799133,
+        -0.311728835105896,
+        1.2768833637237549
+      ]
+    },
+    {
+      "frame": 42,
+      "keys": {
+        "ih": 0.37
+      },
+      "hand": [
+        0.3222925662994385,
+        -0.30361467599868774,
+        1.3531811237335205
+      ]
+    },
+    {
+      "frame": 49,
+      "keys": {
+        "oh": 0.72
+      },
+      "hand": [
+        0.32113343477249146,
+        -0.30344337224960327,
+        1.3571958541870117
+      ]
+    },
+    {
+      "frame": 68,
+      "keys": {
+        "happy": 0.89991
+      },
+      "hand": [
+        0.32487422227859497,
+        -0.3055967092514038,
+        1.3473091125488281
+      ]
+    },
+    {
+      "frame": 83,
+      "keys": {
+        "lookRight": 0.4
+      },
+      "hand": [
+        0.3452535569667816,
+        -0.3196417987346649,
+        1.2211878299713135
+      ]
+    },
+    {
+      "frame": 96,
+      "keys": {},
+      "hand": [
+        0.3004440665245056,
+        -0.25455382466316223,
+        1.0519520044326782
+      ]
+    }
+  ]
+}

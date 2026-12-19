@@ -1,0 +1,15 @@
+{
+  "page": 21,
+  "title": "주인공과 NPC 비교",
+  "id": "21_comparison",
+  "images": [
+    "body/hero_three.png",
+    "body/hero_rear.png",
+    "../lod/shots/hero_face.png",
+    "../lod/shots/hero_hand.png",
+    "body/npc_three.png",
+    "body/npc_rear.png",
+    "../lod/shots/npc_face.png",
+    "../lod/shots/npc_hand.png"
+  ]
+}

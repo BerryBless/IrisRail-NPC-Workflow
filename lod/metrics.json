@@ -1,0 +1,138 @@
+{
+  "source": "../refine/release/Iris_Hero.blend",
+  "sourceSha256": "f75420f55325e4cd0609be929154d538b294a8e7b64ce8b0eb8e7b0c76036801",
+  "stages": [
+    {
+      "key": "hero",
+      "triangles": 871448,
+      "body": 844524,
+      "lamp": 26924,
+      "parts": [
+        844524,
+        0,
+        26924
+      ]
+    },
+    {
+      "key": "trim",
+      "triangles": 704396,
+      "body": 681176,
+      "lamp": 23220,
+      "parts": [
+        616188,
+        64988,
+        23220
+      ],
+      "morphMaxMM": {
+        "blinkLeft": 26.9395,
+        "blinkRight": 26.5974,
+        "aa": 13.5714,
+        "ih": 6.0982,
+        "ou": 10.2109,
+        "ee": 7.5776,
+        "oh": 12.0342,
+        "happy": 24.7994,
+        "angry": 11.3072,
+        "sad": 7.2844,
+        "relaxed": 9.0831,
+        "surprised": 9.1848,
+        "lookUp": 4.2071,
+        "lookDown": 4.6175,
+        "lookLeft": 5.8619,
+        "lookRight": 5.8619
+      }
+    },
+    {
+      "key": "mid",
+      "triangles": 242781,
+      "body": 233581,
+      "lamp": 9200,
+      "parts": [
+        204999,
+        28582,
+        9200
+      ],
+      "morphMaxMM": {
+        "blinkLeft": 26.9395,
+        "blinkRight": 26.5974,
+        "aa": 13.5714,
+        "ih": 6.0982,
+        "ou": 10.2109,
+        "ee": 7.5776,
+        "oh": 12.0342,
+        "happy": 24.7994,
+        "angry": 11.3072,
+        "sad": 7.2844,
+        "relaxed": 9.0831,
+        "surprised": 9.1848,
+        "lookUp": 4.2071,
+        "lookDown": 4.6175,
+        "lookLeft": 5.8619,
+        "lookRight": 5.8619
+      }
+    },
+    {
+      "key": "low",
+      "triangles": 100385,
+      "body": 96763,
+      "lamp": 3622,
+      "parts": [
+        83799,
+        12964,
+        3622
+      ],
+      "morphMaxMM": {
+        "blinkLeft": 26.9395,
+        "blinkRight": 25.7963,
+        "aa": 13.5714,
+        "ih": 6.0982,
+        "ou": 10.2109,
+        "ee": 7.5776,
+        "oh": 12.0342,
+        "happy": 24.7994,
+        "angry": 11.1806,
+        "sad": 7.0841,
+        "relaxed": 9.0831,
+        "surprised": 9.1848,
+        "lookUp": 4.2071,
+        "lookDown": 4.6175,
+        "lookLeft": 5.8619,
+        "lookRight": 5.8619
+      }
+    },
+    {
+      "key": "npc",
+      "triangles": 46719,
+      "body": 44799,
+      "lamp": 1920,
+      "parts": [
+        37500,
+        7299,
+        1920
+      ],
+      "morphMaxMM": {
+        "blinkLeft": 26.0854,
+        "blinkRight": 25.6735,
+        "aa": 13.5714,
+        "ih": 6.0982,
+        "ou": 10.2109,
+        "ee": 7.5776,
+        "oh": 12.0342,
+        "happy": 23.934,
+        "angry": 11.1806,
+        "sad": 7.0841,
+        "relaxed": 8.7777,
+        "surprised": 9.1848,
+        "lookUp": 4.2071,
+        "lookDown": 4.6175,
+        "lookLeft": 5.8619,
+        "lookRight": 5.8619
+      }
+    }
+  ],
+  "primitives": 5,
+  "joints": 76,
+  "keys": 16,
+  "animations": 1,
+  "bytes": 11236268
+}

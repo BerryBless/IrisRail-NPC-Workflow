@@ -1,0 +1,16 @@
+{
+  "page": 15,
+  "title": "손과 장갑",
+  "id": "15_gloves",
+  "images": [
+    "equipment/glove_L_back.png",
+    "equipment/glove_L_palm.png",
+    "equipment/glove_R_back.png",
+    "equipment/glove_R_palm.png",
+    "equipment/glove_side.png",
+    "equipment/glove_stitch.png",
+    "equipment/fingers.png",
+    "equipment/cuff.png",
+    "equipment/button.png"
+  ]
+}

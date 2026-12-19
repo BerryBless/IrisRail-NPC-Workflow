@@ -1,0 +1,14 @@
+{
+  "page": 17,
+  "title": "랜턴을 쥔 왼손",
+  "id": "17_grip",
+  "images": [
+    "equipment/grip.png",
+    "equipment/grip_side.png",
+    "equipment/grip_detail.png",
+    "equipment/lamp_lens.png",
+    "equipment/lamp_handle.png",
+    "equipment/lamp_pivot.png",
+    "equipment/lamp_badge.png"
+  ]
+}

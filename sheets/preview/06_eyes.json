@@ -1,0 +1,14 @@
+{
+  "page": 6,
+  "title": "눈과 시선",
+  "id": "06_eyes",
+  "images": [
+    "heads/detail_eye.png",
+    "heads/detail_eyes.png",
+    "heads/detail_nose_mouth.png",
+    "heads/gaze_left.png",
+    "heads/gaze_right.png",
+    "heads/gaze_up.png",
+    "heads/gaze_down.png"
+  ]
+}

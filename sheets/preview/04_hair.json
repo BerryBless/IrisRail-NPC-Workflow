@@ -1,0 +1,15 @@
+{
+  "page": 4,
+  "title": "단발과 덧붙인 가닥",
+  "id": "04_hair",
+  "images": [
+    "heads/base_front.png",
+    "heads/base_left.png",
+    "heads/base_back.png",
+    "heads/base_right.png",
+    "heads/detail_bangs.png",
+    "heads/locks_front.png",
+    "heads/locks_back.png",
+    "heads/detail_bob.png"
+  ]
+}

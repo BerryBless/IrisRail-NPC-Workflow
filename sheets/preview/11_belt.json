@@ -1,0 +1,14 @@
+{
+  "page": 11,
+  "title": "허리띠와 가방",
+  "id": "11_belt",
+  "images": [
+    "uniform/belt_front.png",
+    "uniform/belt_side.png",
+    "uniform/belt_back.png",
+    "uniform/buckle.png",
+    "uniform/chain.png",
+    "uniform/pouch.png",
+    "uniform/coattail.png"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "page": 9,
+  "title": "재킷과 옷깃",
+  "id": "09_jacket",
+  "images": [
+    "uniform/jacket_front.png",
+    "uniform/jacket_side.png",
+    "uniform/jacket_back.png",
+    "uniform/shoulder.png",
+    "uniform/ribbon.png",
+    "uniform/buttons.png",
+    "uniform/crest.png"
+  ]
+}

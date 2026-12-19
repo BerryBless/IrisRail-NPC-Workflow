@@ -1,0 +1,15 @@
+{
+  "page": 7,
+  "title": "표정",
+  "id": "07_expressions",
+  "images": [
+    "heads/expr_neutral.png",
+    "heads/expr_happy.png",
+    "heads/expr_blink.png",
+    "heads/expr_wink.png",
+    "heads/expr_angry.png",
+    "heads/expr_sad.png",
+    "heads/expr_surprised.png",
+    "heads/expr_relaxed.png"
+  ]
+}

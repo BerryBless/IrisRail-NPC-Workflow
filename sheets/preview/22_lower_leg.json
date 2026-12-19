@@ -1,0 +1,11 @@
+{
+  "page": 22,
+  "title": "무릎과 부츠 안쪽",
+  "id": "22_lower_leg",
+  "images": [
+    "uniform/legs_front.png",
+    "uniform/legs_side.png",
+    "uniform/legs_back.png",
+    "uniform/boot_inner.png"
+  ]
+}

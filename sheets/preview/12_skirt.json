@@ -1,0 +1,13 @@
+{
+  "page": 12,
+  "title": "치마와 자수",
+  "id": "12_skirt",
+  "images": [
+    "uniform/skirt_front.png",
+    "uniform/skirt_side.png",
+    "uniform/skirt_back.png",
+    "uniform/embroidery.png",
+    "uniform/frill.png",
+    "uniform/coattail.png"
+  ]
+}

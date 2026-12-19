@@ -1,0 +1,12 @@
+{
+  "page": 1,
+  "title": "전신과 제복",
+  "id": "01_hero_turnaround",
+  "images": [
+    "body/hero_front.png",
+    "body/hero_left.png",
+    "body/hero_back.png",
+    "heads/head_front.png",
+    "uniform/jacket_back.png"
+  ]
+}

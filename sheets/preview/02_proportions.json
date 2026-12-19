@@ -1,0 +1,13 @@
+{
+  "page": 2,
+  "title": "전신 비례와 높이",
+  "id": "02_proportions",
+  "images": [
+    "body/hero_front.png",
+    "body/hero_left.png",
+    "body/hero_right.png",
+    "body/hero_top.png",
+    "body/hero_three.png",
+    "body/hero_rear.png"
+  ]
+}

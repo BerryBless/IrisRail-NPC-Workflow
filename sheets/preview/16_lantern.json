@@ -1,0 +1,15 @@
+{
+  "page": 16,
+  "title": "철도 신호용 랜턴",
+  "id": "16_lantern",
+  "images": [
+    "equipment/lamp_front.png",
+    "equipment/lamp_left.png",
+    "equipment/lamp_back.png",
+    "equipment/lamp_side.png",
+    "equipment/lamp_angle.png",
+    "equipment/lamp_reverse.png",
+    "equipment/lamp_top.png",
+    "equipment/lamp_bottom.png"
+  ]
+}

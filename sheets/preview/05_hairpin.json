@@ -1,0 +1,13 @@
+{
+  "page": 5,
+  "title": "꽃핀",
+  "id": "05_hairpin",
+  "images": [
+    "heads/head_three_left.png",
+    "heads/detail_pin.png",
+    "heads/detail_pin_side.png",
+    "heads/pin_front.png",
+    "heads/pin_side.png",
+    "heads/pin_back.png"
+  ]
+}

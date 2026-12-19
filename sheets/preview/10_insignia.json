@@ -1,0 +1,14 @@
+{
+  "page": 10,
+  "title": "브로치와 금속 장식",
+  "id": "10_insignia",
+  "images": [
+    "uniform/ribbon.png",
+    "uniform/crest.png",
+    "uniform/buttons.png",
+    "uniform/brooch.png",
+    "uniform/brooch_side.png",
+    "uniform/wings.png",
+    "uniform/stud.png"
+  ]
+}

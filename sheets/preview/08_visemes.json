@@ -1,0 +1,17 @@
+{
+  "page": 8,
+  "title": "발음과 입 모양",
+  "id": "08_visemes",
+  "images": [
+    "heads/expr_aa.png",
+    "heads/expr_ih.png",
+    "heads/expr_ou.png",
+    "heads/expr_ee.png",
+    "heads/expr_oh.png",
+    "heads/expr_aa.png",
+    "heads/expr_ih.png",
+    "heads/expr_ou.png",
+    "heads/expr_ee.png",
+    "heads/expr_oh.png"
+  ]
+}

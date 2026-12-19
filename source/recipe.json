@@ -1,0 +1,12 @@
+{
+  "family": "hd",
+  "model_version": "v3.5-20261108",
+  "geometry_quality": "detailed",
+  "face_limit": 650000,
+  "texture": true,
+  "texture_quality": "detailed",
+  "pbr": true,
+  "delight": true,
+  "prompt_text": "A single original premium anime JRPG playable adult female character, Iris, 26 years old Victorian railway night signal officer. Stunning elegant full body anime game 3D model. Neat symmetric A pose both arms spread 50 degrees from body, palms down, hands open empty, feet separated, legs straight. Slender tall graceful 7 heads proportions, mature beautiful hand-painted Japanese anime face, bright clear turquoise eyes with bold dark winged upper lashes, tiny nose, small closed pink lips, fair skin. Glossy vivid burnt copper short bob hairstyle, pointed outward flicks at jaw, side swept bangs, little brass feather hairclip on left, no hat. High ivory ruffled collar and wine red silk bow with oval glowing aquamarine jewel. Deep petrol teal fitted Victorian riding jacket with small structured puff shoulders, gold piping and two ranks brass buttons, cream shirtfront, tailored long sleeves, ivory cuffs, dark leather gloves. Fitted chocolate leather waist cincher with brass buckle, small leather ticket pouch. Elegant flared pleated knee length dark teal skirt with ivory ruffle petticoat, broad embroidered gold hem, longer split swallowtail coat at back, dark tights, oxblood leather knee high lace up heeled boots with gold buckles. Intricate seams, filigree and crisp thin trim. Consistent design on the back. High-end stylized cel shaded anime game art, smooth clean forms, rich detailed painted textures. Standing upright isolated.",
+  "negative_prompt": "floor, base, pedestal, scenery, text, letters, logo, train, props, lantern, handbag in hand, weapons, multiple people, extra limbs, fused legs, realism, chibi, hats, closed eyes, beard, long hair"
+}

@@ -1,0 +1,15 @@
+{
+  "page": 13,
+  "title": "부츠",
+  "id": "13_boots",
+  "images": [
+    "uniform/boots_front.png",
+    "uniform/boots_side.png",
+    "uniform/boots_back.png",
+    "uniform/soles.png",
+    "uniform/laces.png",
+    "uniform/toe.png",
+    "uniform/boot_clasp.png",
+    "uniform/heel.png"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "page": 20,
+  "title": "와이어프레임 비교",
+  "id": "20_topology",
+  "images": [
+    "body/hero_mesh.png",
+    "body/hero_mesh_face.png",
+    "body/hero_mesh_hem.png",
+    "body/npc_mesh.png",
+    "body/npc_mesh_face.png",
+    "body/npc_mesh_hem.png"
+  ]
+}

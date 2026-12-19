@@ -1,0 +1,15 @@
+{
+  "page": 3,
+  "title": "얼굴과 머리 모양",
+  "id": "03_head",
+  "images": [
+    "heads/head_front.png",
+    "heads/head_three_left.png",
+    "heads/head_left.png",
+    "heads/head_back_three.png",
+    "heads/head_three_right.png",
+    "heads/head_right.png",
+    "heads/head_back.png",
+    "heads/head_top.png"
+  ]
+}
