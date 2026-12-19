@@ -8,6 +8,12 @@
 
 [![주인공과 NPC의 앞뒤, 얼굴, 손과 랜턴 비교](sheets/preview/21_comparison.jpg)](sheets/plates/21_comparison.png)
 
+## 주인공에서 NPC까지 39초
+
+<p align="center"><a href="https://github.com/BerryBless/IrisRail-NPC-Workflow/releases/download/v1.0/Iris_Hero_to_NPC.mp4"><img src="assets/making/Iris_Preview.gif" width="432" alt="주인공의 눈과 옷, 랜턴을 다듬고 면을 줄인 뒤 같은 동작으로 비교하는 39초 영상"></a></p>
+
+미리보기를 누르면 1,080 × 1,350 해상도, 초당 24프레임의 원본 영상을 받을 수 있습니다.
+
 ## 달라진 부분과 그대로 둔 부분
 
 | 비교 항목 | 주인공 | NPC |
